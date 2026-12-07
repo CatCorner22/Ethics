@@ -4,9 +4,6 @@ import os
 # Largest reference Markdown file the scripts will read (refresh or export).
 MAX_INPUT_BYTES = 10 * 1024 * 1024
 
-# Largest export artifact written beside an existing file.
-MAX_OUTPUT_BYTES = 50 * 1024 * 1024
-
 
 class PathValidationError(ValueError):
     """The path is not safe or not usable."""
