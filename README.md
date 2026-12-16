@@ -4,6 +4,8 @@ Research notes from a chat on medical, therapy, legal, and psychedelic-medicine 
 
 **Complete standalone synthesis:** [psychedelic-complete-research-findings.md](psychedelic-complete-research-findings.md) (Passes 1–5, 24 concepts, FDA/jurisdictions/media/journals/codes, best practices with Pass 5 corrections, live `[verify]` audit 25/12/3, and gap analysis). **There is currently no national or international binding ethics code specific to medical psychedelic use.**
 
+**Complete standalone synthesis:** [psychedelic-complete-research-findings.md](psychedelic-complete-research-findings.md) (Passes 1–4, 24 concepts, FDA/jurisdictions/media/journals/codes, PR #3 best practices, and an open/unverified section).
+
 See [psychedelic-ethics-research-chat.md](psychedelic-ethics-research-chat.md) for the full export (four research passes, 24 proposed practice concepts, source map, and the two-track Track A / Track B framework).
 
 **Pass 4 (10–11 November 2026)** adds FDA/trial landscape, five-jurisdiction law vs proposal vs guidance, Cover Story and media criticisms, bioethics journal themes, and an 18-family taxonomy of national professional codes. Source appendices (not a code):
@@ -17,3 +19,8 @@ See [psychedelic-ethics-research-chat.md](psychedelic-ethics-research-chat.md) f
 - [research-notes/verify-audit-pass5.md](research-notes/verify-audit-pass5.md)
 - [research-notes/pass5-societies-cases-jurisdictions.md](research-notes/pass5-societies-cases-jurisdictions.md)
 - [research-notes/pass5-international-equity-research.md](research-notes/pass5-international-equity-research.md)
+
+Knowledge-base materials for ethics, governance, and internal control.
+
+- [Internal controls knowledge base (United States)](docs/internal-controls-knowledge-base.md) — comprehensive, cited article: control categories, failure types, U.S. population evidence, CPA/bookkeeper theft from clients, and common employee theft (easy, hidden, and large-loss schemes) with warning signs and countermeasures.
+- [Psychedelic medicine ethics: living reference](docs/psychedelic-ethics-living-reference.md) — rule-by-rule reference (permanent section IDs, one source list, generated index and health block) condensing the psychedelic ethics research: legal frames, Track A / Track B, consent, touch and boundaries, drug-class safety floors, aftercare and accountability, regulatory status in the USA, Canada, Australia and New Zealand, and the main criticisms. Refresh with `.cursor/skills/living-reference/scripts/refresh_reference.py`.
