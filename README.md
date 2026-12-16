@@ -18,6 +18,11 @@ See [psychedelic-ethics-research-chat.md](psychedelic-ethics-research-chat.md) f
 - [research-notes/pass5-societies-cases-jurisdictions.md](research-notes/pass5-societies-cases-jurisdictions.md)
 - [research-notes/pass5-international-equity-research.md](research-notes/pass5-international-equity-research.md)
 
+**Best-practice files:**
+
+- [Per-drug best practices](psychedelic-best-practices-by-drug.md) — psilocybin, MDMA, ketamine/esketamine, LSD, ayahuasca/DMT, ibogaine, mescaline and others: screening, setting, monitoring, integration, adverse events, diversion, US/Canada status.
+- [Process-level best practices](psychedelic-best-practices-process.md) — consent timing, recording, cooling-off, chaperones, touch, supervision, follow-up, complaints, provider wellbeing, with evidence and criticisms.
+
 Knowledge-base materials for ethics, governance, and internal control.
 
 - [Internal controls knowledge base (United States)](docs/internal-controls-knowledge-base.md) — comprehensive, cited article: control categories, failure types, U.S. population evidence, CPA/bookkeeper theft from clients, and common employee theft (easy, hidden, and large-loss schemes) with warning signs and countermeasures.
