@@ -1,11 +1,8 @@
-"""Validate file paths for living-reference CLI scripts (stdlib only)."""
+"""Validate file paths for one-way-optimal-language CLI scripts (stdlib only)."""
 import os
 
 # Largest reference Markdown file the scripts will read (refresh or export).
 MAX_INPUT_BYTES = 10 * 1024 * 1024
-
-# Largest export artifact written beside an existing file.
-MAX_OUTPUT_BYTES = 50 * 1024 * 1024
 
 
 class PathValidationError(ValueError):
@@ -57,11 +54,3 @@ def assert_input_size(path):
     if size > MAX_INPUT_BYTES:
         raise PathValidationError(
             'file exceeds %d MiB limit (%d bytes)' % (MAX_INPUT_BYTES // (1024 * 1024), size))
-
-
-def assert_output_parent_writable(path):
-    """Output path must not replace a directory; parent must exist."""
-    resolved = validate_user_path(path, must_exist=False)
-    if os.path.exists(resolved) and os.path.isdir(resolved):
-        raise PathValidationError('output path is a directory: %s' % path)
-    return resolved
